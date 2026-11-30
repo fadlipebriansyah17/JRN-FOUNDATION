@@ -1,12 +1,79 @@
 {
-  "contact": {
-    "description": "Jaga Raya Nusantara Foundation — menjaga alam, menguatkan masyarakat, dan melestarikan budaya Indonesia.",
-    "address": "4th floor R.Perifiki, Jl. H. R. Rasuna Said Kav. C-22, Karet Kuningan, Setiabudi, Jakarta Selatan.",
-    "email": "jrnfoundation.id@gmail.com",
-    "instagram": "https://www.instagram.com/jrn.foundation?rpxt=MjIyNjc5MmY1YjRz",
-    "facebook": "#",
-    "youtube": "#",
-    "copyright": "© 2026 Jaga Raya Nusantara Foundation. All rights reserved."
+  "hero": {
+    "image": "https://images.unsplash.com/photo-1586348943529-beaae6c28db9?auto=format&fit=crop&w=2400&q=90",
+    "kicker": "Jaga Raya Nusantara Foundation",
+    "title_1": "Menjaga",
+    "title_em": "Nusantara",
+    "title_3": "Merawat Masa Depan.",
+    "subtitle": "Bersama melestarikan alam, memberdayakan masyarakat, dan merawat warisan budaya Nusantara untuk generasi mendatang.",
+    "btn_1": "Kenali JRN",
+    "btn_2": "Lihat Program",
+    "stats": [
+      {
+        "num": "12+",
+        "label": "Tahun Bergerak"
+      },
+      {
+        "num": "47",
+        "label": "Program Aktif"
+      },
+      {
+        "num": "120k",
+        "label": "Pohon Ditanam"
+      },
+      {
+        "num": "38",
+        "label": "Provinsi Dijangkau"
+      }
+    ]
+  },
+  "about": {
+    "line_1": "Menjaga alam.",
+    "line_2": "Menguatkan masyarakat.",
+    "line_em": "Melestarikan Nusantara.",
+    "paragraphs": [
+      "JRN Foundation adalah organisasi nirlaba Indonesia yang bergerak di bidang konservasi lingkungan, pemberdayaan masyarakat, dan perlindungan keanekaragaman hayati.",
+      "Kami percaya bahwa alam, manusia, dan budaya adalah satu kesatuan yang saling menghidupi. Karena itu, kami hadir bukan hanya untuk merawat hutan dan laut, tetapi juga untuk memperkuat komunitas lokal dan melestarikan tradisi seni budaya Nusantara."
+    ],
+    "cta": "Selengkapnya tentang kami",
+    "image_main": "https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?auto=format&fit=crop&w=900&q=85",
+    "image_accent": "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=400&q=80",
+    "badge_num": "2012",
+    "badge_text": "Berdiri sejak"
+  },
+  "pillars": {
+    "intro": "Seluruh kerja JRN Foundation bertumpu pada empat pilar utama yang saling berhubungan — karena alam yang sehat membutuhkan masyarakat yang berdaya, budaya yang hidup, dan advokasi yang kuat.",
+    "items": [
+      {
+        "icon": "🌿",
+        "title": "Konservasi Alam",
+        "text": "Restorasi hutan kritis, perlindungan satwa endemik, penanaman pohon, dan edukasi ekosistem di seluruh Nusantara."
+      },
+      {
+        "icon": "🤝",
+        "title": "Pemberdayaan Masyarakat",
+        "text": "Ekonomi lokal berkelanjutan, pelatihan keterampilan ramah lingkungan, serta akses pendidikan dan kesehatan."
+      },
+      {
+        "icon": "📢",
+        "title": "Kampanye & Advokasi",
+        "text": "Membangun kesadaran lingkungan dan mendorong kolaborasi dengan pemerintah, swasta, dan komunitas global."
+      },
+      {
+        "icon": "🎭",
+        "title": "Pelestarian Seni & Budaya",
+        "text": "Melestarikan tradisi, seni daerah, dan perfilman nasional sebagai bagian dari identitas Nusantara."
+      }
+    ]
+  },
+  "quote": {
+    "text": "Alam, manusia, dan budaya adalah satu kesatuan yang tak bisa dipisahkan — merawat salah satunya berarti merawat semuanya.",
+    "cite": "— Visi JRN Foundation",
+    "images": [
+      "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=400&q=80",
+      "https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=400&q=80",
+      "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=400&q=80"
+    ]
   },
   "program": {
     "heading": "Program yang memberi dampak nyata di lapangan.",
@@ -39,35 +106,40 @@
       }
     ]
   },
-  "brand": {
-    "name": "JAGARAYA NUSANTARA FOUNDATION",
-    "logo": "/images/uploads/big-logo-jrn-f.png"
-  },
-  "pillars": {
-    "intro": "Seluruh kerja JRN Foundation bertumpu pada empat pilar utama yang saling berhubungan — karena alam yang sehat membutuhkan masyarakat yang berdaya, budaya yang hidup, dan advokasi yang kuat.",
-    "items": [
-      {
-        "icon": "🌿",
-        "title": "Konservasi Alam",
-        "text": "Restorasi hutan kritis, perlindungan satwa endemik, penanaman pohon, dan edukasi ekosistem di seluruh Nusantara."
-      },
-      {
-        "icon": "🤝",
-        "title": "Pemberdayaan Masyarakat",
-        "text": "Ekonomi lokal berkelanjutan, pelatihan keterampilan ramah lingkungan, serta akses pendidikan dan kesehatan."
-      },
-      {
-        "icon": "📢",
-        "title": "Kampanye & Advokasi",
-        "text": "Membangun kesadaran lingkungan dan mendorong kolaborasi dengan pemerintah, swasta, dan komunitas global."
-      },
-      {
-        "icon": "🎭",
-        "title": "Pelestarian Seni & Budaya",
-        "text": "Melestarikan tradisi, seni daerah, dan perfilman nasional sebagai bagian dari identitas Nusantara."
-      }
-    ]
-  },
+  "news": [
+    {
+      "tag": "Konservasi Alam",
+      "date": "12 Oktober 2025",
+      "title": "Penanaman Mangrove Bersama Masyarakat Pesisir",
+      "image": "https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=600&q=80",
+      "summary": "Warga pesisir dan relawan JRN Foundation bergotong royong menanam mangrove untuk menjaga garis pantai dan rumah bagi biota laut.",
+      "body": "Kegiatan penanaman mangrove ini melibatkan masyarakat pesisir bersama relawan JRN Foundation.\n\n## Mengapa mangrove?\n\nMangrove melindungi pantai dari abrasi, menjadi tempat berkembang biak ikan dan kepiting, serta menyerap karbon dalam jumlah besar.\n\n## Jalannya kegiatan\n\nTulis di sini lokasi, jumlah bibit, jumlah peserta, dan cerita singkat dari warga.\n\n## Langkah selanjutnya\n\nTulis rencana perawatan dan pemantauan bibit."
+    },
+    {
+      "tag": "Pemberdayaan",
+      "date": "8 Oktober 2025",
+      "title": "Pelatihan Ekonomi Kreatif untuk Perempuan Desa",
+      "image": "https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=600&q=80",
+      "summary": "Perempuan desa mengikuti pelatihan ekonomi kreatif untuk membuka peluang usaha yang ramah lingkungan.",
+      "body": "Pelatihan ini dirancang agar perempuan desa memiliki keterampilan dan penghasilan tambahan dari potensi lokal.\n\n## Materi pelatihan\n\nTulis materi, misalnya pengolahan hasil bumi, kerajinan, dan pemasaran.\n\n## Dampak yang diharapkan\n\nTulis harapan dan cerita peserta."
+    },
+    {
+      "tag": "Pendidikan",
+      "date": "3 Oktober 2025",
+      "title": "Edukasi Lingkungan untuk Generasi Muda Indonesia",
+      "image": "https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=600&q=80",
+      "summary": "Anak-anak dan generasi muda diajak mengenal ekosistem dan membiasakan perilaku ramah lingkungan.",
+      "body": "Edukasi lingkungan adalah investasi jangka panjang bagi masa depan Nusantara.\n\n## Kegiatan\n\nTulis lokasi sekolah atau komunitas, jumlah peserta, dan bentuk kegiatan.\n\n## Pesan utama\n\nTulis pesan yang ingin disampaikan kepada generasi muda."
+    },
+    {
+      "tag": "Seni & Budaya",
+      "date": "28 September 2025",
+      "title": "Festival Budaya Lokal di Nusa Tenggara",
+      "image": "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=600&q=80",
+      "summary": "Festival budaya lokal menampilkan tari, musik, dan kerajinan daerah sebagai wujud pelestarian warisan Nusantara.",
+      "body": "Festival ini menjadi ruang bagi seniman dan masyarakat setempat untuk merayakan budayanya.\n\n## Penampilan\n\nTulis daftar pertunjukan dan pengisi acara.\n\n## Harapan\n\nTulis harapan untuk keberlanjutan tradisi."
+    }
+  ],
   "join": {
     "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=2000&q=85",
     "kicker": "Bergabung bersama kami",
@@ -76,87 +148,45 @@
     "btn_1": "Hubungi Kami",
     "btn_2": "Pelajari Lebih Lanjut"
   },
-  "about": {
-    "paragraphs": [
-      "JRN Foundation adalah organisasi nirlaba Indonesia yang bergerak di bidang konservasi lingkungan, pemberdayaan masyarakat, dan perlindungan keanekaragaman hayati.",
-      "Kami percaya bahwa alam, manusia, dan budaya adalah satu kesatuan yang saling menghidupi. Karena itu, kami hadir bukan hanya untuk merawat hutan dan laut, tetapi juga untuk memperkuat komunitas lokal dan melestarikan tradisi seni budaya Nusantara."
+  "contact": {
+    "description": "Jaga Raya Nusantara Foundation — menjaga alam, menguatkan masyarakat, dan melestarikan budaya Indonesia sejak 2012.",
+    "address": "Jl. Nusantara No. 1, Indonesia",
+    "email": "info@jrnfoundation.or.id",
+    "instagram": "#",
+    "facebook": "#",
+    "youtube": "#",
+    "copyright": "© 2025 Jaga Raya Nusantara Foundation. All rights reserved.",
+    "whatsapp": "6281234567890",
+    "whatsapp_message": "Halo JRN Foundation, saya ingin bertanya / berkolaborasi."
+  },
+  "about_page": {
+    "kicker": "Tentang Kami",
+    "title": "Jaga Raya Nusantara Foundation",
+    "intro": "Organisasi nirlaba Indonesia yang bergerak di bidang konservasi lingkungan, pemberdayaan masyarakat, dan pelestarian seni budaya Nusantara sejak 2012.",
+    "image": "https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?auto=format&fit=crop&w=900&q=85",
+    "story": "JRN Foundation berdiri pada 2012 dengan keyakinan bahwa alam, manusia, dan budaya adalah satu kesatuan yang saling menghidupi.\n\nTulis di sini kisah awal berdirinya JRN, siapa pendirinya, dan perjalanan lembaga hingga hari ini.",
+    "vision": "Alam, manusia, dan budaya adalah satu kesatuan yang tak bisa dipisahkan — merawat salah satunya berarti merawat semuanya.",
+    "missions": [
+      "Merestorasi hutan dan melindungi keanekaragaman hayati Nusantara.",
+      "Memberdayakan masyarakat melalui ekonomi lokal berkelanjutan, pendidikan, dan kesehatan.",
+      "Membangun kesadaran dan kolaborasi lintas pihak lewat kampanye dan advokasi.",
+      "Melestarikan tradisi, seni daerah, dan perfilman nasional."
     ],
-    "line_1": "Menjaga alam.",
-    "line_2": "Menguatkan masyarakat.",
-    "badge_text": "Berdiri sejak",
-    "badge_num": "2026",
-    "image_accent": "/images/uploads/464564654.jpeg",
-    "cta": "Selengkapnya tentang kami",
-    "line_em": "Melestarikan Nusantara.",
-    "image_main": "/images/uploads/543535434.jpeg"
-  },
-  "news": [
-    {
-      "tag": "Konservasi Alam",
-      "date": "12 Oktober 2025",
-      "title": "Penanaman Mangrove Bersama Masyarakat Pesisir",
-      "image": "https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=600&q=80"
-    },
-    {
-      "tag": "Pemberdayaan",
-      "date": "8 Oktober 2025",
-      "title": "Pelatihan Ekonomi Kreatif untuk Perempuan Desa",
-      "image": "https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=600&q=80"
-    },
-    {
-      "tag": "Pendidikan",
-      "date": "3 Oktober 2025",
-      "title": "Edukasi Lingkungan untuk Generasi Muda Indonesia",
-      "image": "https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=600&q=80"
-    },
-    {
-      "tag": "Seni & Budaya",
-      "date": "28 September 2025",
-      "title": "Festival Budaya Lokal di Nusa Tenggara",
-      "image": "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=600&q=80"
-    },
-    {
-      "date": "25 November 2026",
-      "tag": "Pendidikan",
-      "title": "Hari Guru Nasional 2026: Anak TK Belajar di Kebun Bersama JRN Foundation",
-      "image": "/images/uploads/screenshot-766-.png"
-    }
-  ],
-  "hero": {
-    "title_1": "Menjaga",
-    "title_3": "Merawat Masa Depan.",
-    "btn_1": "Kenali JRN",
-    "btn_2": "Lihat Program",
-    "title_em": "Nusantara",
-    "kicker": "Jaga Raya Nusantara Foundation",
-    "subtitle": "Bersama melestarikan alam, memberdayakan masyarakat, dan merawat warisan budaya Nusantara untuk generasi mendatang.",
-    "image": "/images/uploads/whatsapp-image-2026-10-25-at-15.10.49.jpeg",
-    "stats": [
+    "values": [
       {
-        "num": "2026",
-        "label": "Tahun Bergerak"
+        "title": "Keberlanjutan",
+        "text": "Setiap program dirancang untuk dampak jangka panjang."
       },
       {
-        "num": "4",
-        "label": "Program Aktif"
+        "title": "Kebersamaan",
+        "text": "Bekerja bersama masyarakat, pemerintah, swasta, dan komunitas."
       },
       {
-        "num": "120k",
-        "label": "Pohon Ditanam"
-      },
-      {
-        "num": "38",
-        "label": "Provinsi Dijangkau"
+        "title": "Keterbukaan",
+        "text": "Transparan dalam program dan penggunaan dukungan."
       }
-    ]
-  },
-  "quote": {
-    "text": "Alam, manusia, dan budaya adalah satu kesatuan yang tak bisa dipisahkan — merawat salah satunya berarti merawat semuanya.",
-    "cite": "— Visi JRN Foundation",
-    "images": [
-      "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=400&q=80",
-      "https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=400&q=80",
-      "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=400&q=80"
-    ]
+    ],
+    "team": [],
+    "cta_text": "Ingin berkolaborasi atau mendukung program kami?"
   }
 }
