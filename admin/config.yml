@@ -22,6 +22,8 @@ collections:
               - {label: Logo JRN (PNG/SVG transparan), name: logo, widget: image, required: false}
               - {label: Nama di Samping Logo, name: name, widget: string, required: false}
               - {label: Favicon (ikon tab browser), name: favicon, widget: image, required: false}
+              - {label: Simbol (dipakai jika logo kosong), name: symbol, widget: string, required: false}
+              - {label: Judul Tab Browser, name: page_title, widget: string, required: false}
           - label: Halaman Utama (Hero)
             name: hero
             widget: object
