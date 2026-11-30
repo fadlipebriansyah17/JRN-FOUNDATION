@@ -2,7 +2,9 @@
   "brand": {
     "logo": "",
     "name": "JRN FOUNDATION",
-    "favicon": ""
+    "favicon": "",
+    "symbol": "❧",
+    "page_title": "JRN Foundation — Jaga Raya Nusantara"
   },
   "hero": {
     "image": "https://images.unsplash.com/photo-1586348943529-beaae6c28db9?auto=format&fit=crop&w=2400&q=90",
