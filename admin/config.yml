@@ -15,14 +15,6 @@ collections:
         label: Semua Konten Website
         file: content/site.json
         fields:
-          - label: Logo dan Nama (Kiri Atas)
-            name: brand
-            widget: object
-            fields:
-              - {label: Nama di Kiri Atas, name: name, widget: string, required: false, hint: "Contoh JRN FOUNDATION. Kosong = memakai nama bawaan"}
-              - {label: Logo (gambar, opsional), name: logo, widget: image, required: false, hint: "Jika diisi, logo menggantikan simbol kecil. Disarankan PNG transparan"}
-              - {label: Simbol kecil (dipakai jika tidak ada logo), name: symbol, widget: string, required: false}
-              - {label: Judul Tab Browser, name: page_title, widget: string, required: false}
           - label: Halaman Utama (Hero)
             name: hero
             widget: object
@@ -106,6 +98,8 @@ collections:
               - {label: Tanggal (tulis bebas), name: date, widget: string}
               - {label: Judul, name: title, widget: string}
               - {label: Foto, name: image, widget: image}
+              - {label: Ringkasan Singkat (tampil di kartu), name: summary, widget: text, required: false}
+              - {label: Isi Artikel Lengkap, name: body, widget: markdown, required: false, hint: "Bisa memakai judul, cetak tebal, daftar, tautan, dan menyisipkan foto."}
           - label: Ajakan Bergabung
             name: join
             widget: object
@@ -123,7 +117,40 @@ collections:
               - {label: Deskripsi Footer, name: description, widget: text}
               - {label: Alamat, name: address, widget: string}
               - {label: Email, name: email, widget: string}
+              - {label: Nomor WhatsApp (format 62812xxxx, tanpa + dan spasi), name: whatsapp, widget: string, required: false}
+              - {label: Pesan Pembuka WhatsApp, name: whatsapp_message, widget: string, required: false}
               - {label: Link Instagram, name: instagram, widget: string}
               - {label: Link Facebook, name: facebook, widget: string}
               - {label: Link YouTube, name: youtube, widget: string}
               - {label: Teks Copyright, name: copyright, widget: string}
+          - label: Halaman Tentang Kami (Lengkap)
+            name: about_page
+            widget: object
+            fields:
+              - {label: Teks Kecil, name: kicker, widget: string}
+              - {label: Judul Halaman, name: title, widget: string}
+              - {label: Pengantar, name: intro, widget: text}
+              - {label: Foto Utama, name: image, widget: image}
+              - {label: Kisah Kami, name: story, widget: markdown}
+              - {label: Visi, name: vision, widget: text}
+              - label: Misi
+                name: missions
+                widget: list
+                field: {label: Poin Misi, name: text, widget: text}
+              - label: Nilai-Nilai
+                name: values
+                widget: list
+                summary: "{{fields.title}}"
+                fields:
+                  - {label: Judul, name: title, widget: string}
+                  - {label: Deskripsi, name: text, widget: text}
+              - label: Tim / Pengurus
+                name: team
+                widget: list
+                required: false
+                summary: "{{fields.name}} - {{fields.role}}"
+                fields:
+                  - {label: Nama, name: name, widget: string}
+                  - {label: Jabatan, name: role, widget: string}
+                  - {label: Foto, name: photo, widget: image, required: false}
+              - {label: Teks Ajakan di Bagian Bawah, name: cta_text, widget: string}
