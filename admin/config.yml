@@ -15,6 +15,13 @@ collections:
         label: Semua Konten Website
         file: content/site.json
         fields:
+          - label: Logo dan Nama Website
+            name: brand
+            widget: object
+            fields:
+              - {label: Logo JRN (PNG/SVG transparan), name: logo, widget: image, required: false}
+              - {label: Nama di Samping Logo, name: name, widget: string, required: false}
+              - {label: Favicon (ikon tab browser), name: favicon, widget: image, required: false}
           - label: Halaman Utama (Hero)
             name: hero
             widget: object
